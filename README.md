@@ -1,19 +1,22 @@
-# Datenschutzerklärung
-Diese App erhebt, speichert, verarbeitet oder übermittelt keinerlei personenbezogene Daten.
-Alle Funktionen der App arbeiten ausschließlich lokal auf dem Gerät des Nutzers.
-Es findet keine Verbindung zu externen Servern statt, und es werden keine Daten mit Dritten geteilt.
+# Privacy Policy
 
-Erhobene Daten:
-Keine.
+The app “Kaizen Habit App” by "planandpaper" does not collect, store, process, or transmit any personal data.
+All functions of the app operate exclusively locally on the user’s device.
+There is no connection to external servers, and no data is shared with third parties.
 
-Weitergabe von Daten:
-Keine.
+Collected data:
+None.
 
-Analyse- oder Tracking-Tools:
-Keine.
+Data sharing:
+None.
 
-Kontakt
-Bei Fragen zur App oder zu dieser Datenschutzerklärung können Sie sich an folgende Adresse wenden:
+Analytics or tracking tools:
+None.
+
+If you installed this application from Google Play, then Google Play does collect some personal data. Please see the privacy policy for Google Play Services here: https://policies.google.com/privacy
+
+Contact
+If you have questions about the app or this privacy policy, you can contact the following address:
 steffenb1991.8@gmail.com
 
-Stand: 12 2025
+Last updated: 12/2025
